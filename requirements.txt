@@ -1,0 +1,9 @@
+# Versions the screener was verified against on live data (2026-10-08).
+# yfinance is pinned exactly: its field units and error behavior change between
+# releases (see docs/HISTORY.md, bug 1 and bug 5). Re-verify live before bumping it.
+yfinance==1.7.0
+pandas>=3.0,<4
+numpy>=2.4,<3
+scipy>=1.17,<2
+openpyxl>=3.1,<4   # --excel
+lxml>=6.1,<7       # --sp500 (pandas.read_html)
